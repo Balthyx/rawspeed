@@ -193,7 +193,9 @@
 			<Color x="1" y="1">BLUE</Color>
 		</CFA>
 		<Crop x="52" y="10" width="0" height="-6"/>
-		<Sensor black="126" white="4095"/>
+		<Sensor black="126" white="4077" iso_list="100 200"/>
+        <Sensor black="126" white="4030" iso_list="400"/>
+        <Sensor black="126" white="3971" iso_list="800 1600"/>
 		<BlackAreas>
 			<Vertical x="0" width="46"/>
 		</BlackAreas>
